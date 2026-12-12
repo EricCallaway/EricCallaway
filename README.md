@@ -33,15 +33,15 @@ My passion is Software Engineering, Data Engineering, Data Science, Machine Lear
 <!--START_SECTION:waka-->
 
 ```python
-From: 22 November 2024 - To: 11 December 2026
+From: 22 November 2024 - To: 12 December 2026
 
-Total Time: 2,652 hrs 39 mins
+Total Time: 2,655 hrs 52 mins
 
-Python                     1,596 hrs 3 mins      >>>>>>>>>----------------   37.46 %
-AWS Console                184 hrs 35 mins       >------------------------   04.33 %
+Python                     1,597 hrs 39 mins     >>>>>>>>>----------------   37.44 %
+AWS Console                184 hrs 59 mins       >------------------------   04.34 %
+SQL                        110 hrs 23 mins       >------------------------   02.59 %
 TypeScript                 110 hrs 20 mins       >------------------------   02.59 %
-SQL                        110 hrs 6 mins        >------------------------   02.58 %
-JavaScript                 90 hrs 3 mins         >------------------------   02.11 %
+JavaScript                 90 hrs 7 mins         >------------------------   02.11 %
 Bash                       27 hrs 14 mins        -------------------------   00.64 %
 ```
 
