@@ -33,7 +33,7 @@ My passion is Software Engineering, Data Engineering, Data Science, Machine Lear
 <!--START_SECTION:waka-->
 
 ```python
-From: 22 November 2024 - To: 13 December 2026
+From: 22 November 2024 - To: 14 December 2026
 
 Total Time: 2,655 hrs 52 mins
 
